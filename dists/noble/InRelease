@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: Ryder Robots
 Label: Ryder Robots
 Codename: noble
-Date: Sun, 11 Oct 2026 10:21:16 UTC
+Date: Thu, 05 Nov 2026 11:19:42 UTC
 Architectures: arm64 amd64
 Components: main
 Description: Ryder Robots ROS2 Debian Packages
 MD5Sum:
- f18fbf056fa42a5a34bc526515d77dc6 2063 main/binary-arm64/Packages
- d5267711784902a3a860be2f08683e93 1110 main/binary-arm64/Packages.gz
+ b43f0c5b275a2f98ea9eea981c0d4aca 2872 main/binary-arm64/Packages
+ 722c0b810ad8e01eef8c6f20237d71d3 1417 main/binary-arm64/Packages.gz
  1c094b582d169467fad94fc29fa24c91 124 main/binary-arm64/Release
- 4104735d142835f5931cf31574836319 1696 main/binary-amd64/Packages
- 0c99014e9eabc6e647c9d6f64212fc7b 924 main/binary-amd64/Packages.gz
+ eab0353cad6caef0e5ca57a86d99e448 2505 main/binary-amd64/Packages
+ bc470527db9464a65cd5d55abcfea535 1227 main/binary-amd64/Packages.gz
  887597821004174fc8e953d64825ee07 124 main/binary-amd64/Release
 SHA1:
- 2088581d187c1d230877f8231a4cf5186de6475e 2063 main/binary-arm64/Packages
- 91ebc74cc75f37b431136f8dd5c1ce3b0fc18c82 1110 main/binary-arm64/Packages.gz
+ aec210aad6c0057310357c7af44e578254cbfacd 2872 main/binary-arm64/Packages
+ b883efe01b6a6230a18545e6836f3d54fabc0184 1417 main/binary-arm64/Packages.gz
  dfa51f9118e077746ab97b3f0af573f279c77e27 124 main/binary-arm64/Release
- 56eb3652f409b90d2f1d664ed333f8b0165b19ea 1696 main/binary-amd64/Packages
- e7e23b0f2a31dc426b573abe6c24d1635d27c726 924 main/binary-amd64/Packages.gz
+ e0ed7abf8d489d3e840b3e97e6e33a2bdb21bf51 2505 main/binary-amd64/Packages
+ cbf91f1243c0097b406c2cc7ab572272dc9d1a62 1227 main/binary-amd64/Packages.gz
  6ae8e43eeb74e72710338e1ccaed53e4633a37d1 124 main/binary-amd64/Release
 SHA256:
- 2c35aa70d42fa2f838a774cc0cdd33bc99c1431cd368f952a9c6c769383ecebc 2063 main/binary-arm64/Packages
- 22be7d6b7c519ba8963ec5c9f93d9e483f7aae6a1b47cdc2360dca37bc03c881 1110 main/binary-arm64/Packages.gz
+ cd78a01ac96ba34f041caf75e3e5b3aa52d8b7377c2b57b1f09f70954b00b51b 2872 main/binary-arm64/Packages
+ 68608b9b2659e3e1dd068099975903eb221cd1fece87c2bc4141ebe9a50b9cac 1417 main/binary-arm64/Packages.gz
  3f091951556001988b99967f4f91861e746679648195a541e0bde94d0058a2de 124 main/binary-arm64/Release
- de0801300f74ad517b6a6f8fa57db7ca6170bf36992315c248a053b677a2d6a2 1696 main/binary-amd64/Packages
- 506092cf52c0b175a729a2310abf5fc91e512c50fa2e063a68288e397a2909f4 924 main/binary-amd64/Packages.gz
+ 07da459572374e36d5620edccf42be1f5263145d9e77bb7b6199718853ec2365 2505 main/binary-amd64/Packages
+ 79a8bc55c18fbf2247457910f60a5249fc631a1dbd1a406b1f66b286eb560fa2 1227 main/binary-amd64/Packages.gz
  fa326f6fca8fd82568695d95894aa64729b28793209b7099269bf82e7dd02eb6 124 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTbZ1OH6kX+GpGfsuTBV9lG6MWK6QUCastjHAAKCRDBV9lG6MWK
-6dP5AP0e1oBB8hXMWEC7XEjX7aSFko/6tRobefRNykcmsoxw0QD9GyQty9r59qrq
-7Ijn9X97MSGbdTeDykOsDf4aWA8bhgo=
-=KPWL
+iHUEARYKAB0WIQTbZ1OH6kX+GpGfsuTBV9lG6MWK6QUCauxmTgAKCRDBV9lG6MWK
+6dRiAQDwAkeIFzEReberTgd5hCPvtaAdR3jhzRHmMdhRCzAZuQD/Ycp8rJhWXfWa
+H7VQS9IBHYJpQQ8GiMwzGkQMwfrpDgs=
+=4bp+
 -----END PGP SIGNATURE-----

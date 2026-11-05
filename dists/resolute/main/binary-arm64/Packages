@@ -1,3 +1,21 @@
+Package: rr-dockerhub
+Version: 3.1.1-1
+Architecture: all
+Maintainer: Aaron Spiteri <azzmosphere@gmail.com>
+Installed-Size: 40
+Depends: docker.io | docker-ce, docker-compose-v2 | docker-compose-plugin, apache2-utils, adduser, curl, openssl, init-system-helpers
+Priority: optional
+Section: net
+Filename: pool/main/r/rr-dockerhub/rr-dockerhub_3.1.1-1_all.deb
+Size: 8198
+SHA256: ecdf5f97826cb28c864a61c0fca1dcc13f3936c932eaf5015ed9104267628422
+SHA1: 11c9ab849477feacf84f306d76b93c4cd12c45a0
+MD5sum: bc959d67426a8b48d4c640dfe2829efc
+Description: Private container registry host: compose stack, unit, tools
+ A container registry as a docker compose stack, with a oneshot unit whose
+ start and reload are 'compose up -d', a tool for its logins and a status
+ check. TLS and logins are provisioned on the host. Carries no credentials.
+
 Package: rr-emod-serde
 Architecture: arm64
 Depends: adduser,  libeigen3-dev (>= 3.4),  libsodium-dev (>= 1.0.18),  libsodium23 (>= 1.0.18),  rr-libtorch (>= 2.12.1),  rr-libtorch (<< 2.12.1.0), hailort, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgrpc++1.51t64 (>= 1.51.1), libgrpc29t64 (>= 1.51.1), libprotobuf32t64 (>= 3.21.12), libsodium23 (>= 0.6.0), libstdc++6 (>= 12)

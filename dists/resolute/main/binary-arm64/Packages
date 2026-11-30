@@ -18,18 +18,18 @@ Description: Private container registry host: compose stack, unit, tools
 
 Package: rr-emod-serde
 Architecture: arm64
-Depends: adduser,  libeigen3-dev (>= 3.4),  libsodium-dev (>= 1.0.18),  libsodium23 (>= 1.0.18),  rr-libtorch (>= 2.12.1),  rr-libtorch (<< 2.12.1.0), hailort, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgrpc++1.51t64 (>= 1.51.1), libgrpc29t64 (>= 1.51.1), libprotobuf32t64 (>= 3.21.12), libsodium23 (>= 0.6.0), libstdc++6 (>= 12)
+Depends: adduser,  libeigen3-dev (>= 3.4),  libsodium-dev (>= 1.0.18),  libsodium23 (>= 1.0.18),  rr-libtorch (>= 2.12.1),  rr-libtorch (<< 2.12.1.0), hailort, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgrpc++1.51t64 (>= 1.51.1), libgrpc29t64 (>= 1.51.1), libprotobuf32t64 (>= 3.21.12), libsodium23 (>= 0.6.0), libstdc++6 (>= 14)
 Priority: optional
 Section: libs
-Filename: pool/main/r/rr-emod-serde/rr-emod-serde_0.9.0~test202611301740.g4952968.dirty_arm64.deb
-Size: 724914
-SHA256: 3466b07830619eeb78f4ac47bea846a0fc8f50763806407451742d923f5b5a62
-SHA1: d62f2b26d167307d9130428cb3e64ad3b0775e4b
-MD5sum: 8abdf1ec5dd55d7e7a144c1e50141f4a
+Filename: pool/main/r/rr-emod-serde/rr-emod-serde_0.9.1~test202611302119.gba97b3b.dirty_arm64.deb
+Size: 760400
+SHA256: a8f75d5fcbdc880dbee3dfe3bb080202c5ce5670d753b5d8fdcba6fd219bc52c
+SHA1: 27071c3de3a23c030e96e734d4aaca53937726d4
+MD5sum: 9c8527d3f550804110d07daa68ec564f
 Description: Ryder Robots eModule serialisation/deserialisation library
 Maintainer: Aaron Spiteri <azzmosphere@gmail.com>
-Version: 0.9.0~test202611301740.g4952968.dirty
-Installed-Size: 2787
+Version: 0.9.1~test202611302119.gba97b3b.dirty
+Installed-Size: 2923
 
 Package: rr-libtorch
 Version: 2.12.1-1

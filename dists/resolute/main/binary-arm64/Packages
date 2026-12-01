@@ -21,15 +21,15 @@ Architecture: arm64
 Depends: adduser,  libeigen3-dev (>= 3.4),  libsodium-dev (>= 1.0.18),  libsodium23 (>= 1.0.18),  rr-libtorch (>= 2.12.1),  rr-libtorch (<< 2.12.1.0), hailort, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgrpc++1.51t64 (>= 1.51.1), libgrpc29t64 (>= 1.51.1), libprotobuf32t64 (>= 3.21.12), libsodium23 (>= 0.6.0), libstdc++6 (>= 12)
 Priority: optional
 Section: libs
-Filename: pool/main/r/rr-emod-serde/rr-emod-serde_0.9.2~test202612010908.gba97b3b.dirty_arm64.deb
-Size: 746292
-SHA256: 95035f34539bad65c77024dce6efefe41c760db81e93598514866a1febc57ce5
-SHA1: 093154f9f793e6c4c4af7d227dd4d48c252f1405
-MD5sum: db84b4096d230f6b167b2ee43275f70e
+Filename: pool/main/r/rr-emod-serde/rr-emod-serde_0.9.3~test202612011110.g8efce7a.dirty_arm64.deb
+Size: 764396
+SHA256: db09f04c9cc93a6f85c08bf96fbea8486d1f18d542ddf886c2b2322eb0f47073
+SHA1: de7b1d9b9d7d18d89b0dedaeb8ff1ac81ea88f19
+MD5sum: 5851dd3b614cb361522850a8f71f8991
 Description: Ryder Robots eModule serialisation/deserialisation library
 Maintainer: Aaron Spiteri <azzmosphere@gmail.com>
-Version: 0.9.2~test202612010908.gba97b3b.dirty
-Installed-Size: 2906
+Version: 0.9.3~test202612011110.g8efce7a.dirty
+Installed-Size: 2978
 
 Package: rr-libtorch
 Version: 2.12.1-1

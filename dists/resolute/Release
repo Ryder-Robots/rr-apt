@@ -1,27 +1,27 @@
 Origin: Ryder Robots
 Label: Ryder Robots
 Codename: resolute
-Date: Tue, 01 Dec 2026 00:14:24 UTC
+Date: Tue, 01 Dec 2026 09:45:12 UTC
 Architectures: arm64 amd64
 Components: main
 Description: Ryder Robots ROS2 Debian Packages
 MD5Sum:
- a7dcc3cf3be4e8dd43b2ad8936176f39 2627 main/binary-arm64/Packages
- d375640331ab54c228dbb22058e37088 1298 main/binary-arm64/Packages.gz
+ 6c3cd817ecf993eaa51755dc990ae5c3 2627 main/binary-arm64/Packages
+ e561951cb618689a0adf8c6296b44354 1299 main/binary-arm64/Packages.gz
  1c094b582d169467fad94fc29fa24c91 124 main/binary-arm64/Release
  8baaeb671ca6338ea38ded066d64a923 1502 main/binary-amd64/Packages
  cd9c592e3ea010ecd06b5b19a908a9a8 829 main/binary-amd64/Packages.gz
  887597821004174fc8e953d64825ee07 124 main/binary-amd64/Release
 SHA1:
- 6b18907c03366c6a2f2a0cef89ee0ef5a65cf3f1 2627 main/binary-arm64/Packages
- c98c58a2514dd500ea80e1aa3f67f41e846c2cc4 1298 main/binary-arm64/Packages.gz
+ cba2a8aabef21209e6874fff315b170475c59416 2627 main/binary-arm64/Packages
+ c3f50d15bdcc2fceaa8496f08bccbebb2a3a9343 1299 main/binary-arm64/Packages.gz
  dfa51f9118e077746ab97b3f0af573f279c77e27 124 main/binary-arm64/Release
  fcc27f9d6d08b070a4d66a8fcb06510347821436 1502 main/binary-amd64/Packages
  78ef06946994300557c6aa5abf3172daf3d47263 829 main/binary-amd64/Packages.gz
  6ae8e43eeb74e72710338e1ccaed53e4633a37d1 124 main/binary-amd64/Release
 SHA256:
- a1c652830b662f9ea0d47aa57cde33489607b899a90837dcc54d06eb18753b40 2627 main/binary-arm64/Packages
- da0669e9bc76c658804c7bde0e3d6e8f5bb03a6f39503565decd8f7f4d4a99a2 1298 main/binary-arm64/Packages.gz
+ a966da946db26bee1c47fa5dcf0ee68ccd8a9cf851c6b2d27a9df052229a2fc2 2627 main/binary-arm64/Packages
+ 09b76ef949f98d53dced5cd5e5bb0b6ed7eec8bfc8774ee36cc1e1aa547bfa51 1299 main/binary-arm64/Packages.gz
  3f091951556001988b99967f4f91861e746679648195a541e0bde94d0058a2de 124 main/binary-arm64/Release
  ffc3701add544b6d552ae3de2638de8409e793509a4f2c4dff0d96cc33c7706b 1502 main/binary-amd64/Packages
  4bff05d6b6dc9fa27dcbc1539c534a18abab080212de5fc4e06e71e535a7eecb 829 main/binary-amd64/Packages.gz

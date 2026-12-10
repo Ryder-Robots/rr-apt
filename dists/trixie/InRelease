@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Ryder Robots
+Label: Ryder Robots
+Codename: trixie
+Date: Wed, 09 Dec 2026 23:13:43 UTC
+Architectures: arm64 amd64
+Components: main
+Description: Ryder Robots Debian 13 (trixie) Packages
+MD5Sum:
+ 5516b6293252aa1b801733dd4e4aa2e4 903 main/binary-arm64/Packages
+ 98d114e4ad209c88452c32f59a5d24ef 567 main/binary-arm64/Packages.gz
+ d98e33091031d7ca8d063fe08e09b767 131 main/binary-arm64/Release
+ 5516b6293252aa1b801733dd4e4aa2e4 903 main/binary-amd64/Packages
+ 98d114e4ad209c88452c32f59a5d24ef 567 main/binary-amd64/Packages.gz
+ c91c350609d36c12d4462b87ee1e9af3 131 main/binary-amd64/Release
+SHA1:
+ c6f943edb55554f7ea71ba7c75215257bb928457 903 main/binary-arm64/Packages
+ 5d309b9f4f8e95a7a3a39572fa0aa33f50c34b6c 567 main/binary-arm64/Packages.gz
+ c337992498bf741f4b2da0dd9f2842d729334341 131 main/binary-arm64/Release
+ c6f943edb55554f7ea71ba7c75215257bb928457 903 main/binary-amd64/Packages
+ 5d309b9f4f8e95a7a3a39572fa0aa33f50c34b6c 567 main/binary-amd64/Packages.gz
+ 7029c8311f50f116a7d202220a664908dd56d7be 131 main/binary-amd64/Release
+SHA256:
+ 751a6a79eb9d6758faec7b2bde86b87565eefddeba95267c576aa1fdc1f5f9aa 903 main/binary-arm64/Packages
+ 8f9b3df1cb7160ba141fc488e537756ba79be54bdd3516821c767fd9b0a20ceb 567 main/binary-arm64/Packages.gz
+ c2b00393a30e0e5456883d7f0f9f5be8d10928c92c8334306338c826e98e2c18 131 main/binary-arm64/Release
+ 751a6a79eb9d6758faec7b2bde86b87565eefddeba95267c576aa1fdc1f5f9aa 903 main/binary-amd64/Packages
+ 8f9b3df1cb7160ba141fc488e537756ba79be54bdd3516821c767fd9b0a20ceb 567 main/binary-amd64/Packages.gz
+ 5f8ecb88e2eff12a8a43d5a3ea9c40335528aeb96cb936e9fa93b8ae880f3898 131 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTbZ1OH6kX+GpGfsuTBV9lG6MWK6QUCaxngpwAKCRDBV9lG6MWK
+6QEqAQCej+yIL7myxN48zcHNXTqqf8ap/dLtohADqxVg/V3OqgEAsuDagzi6UnzH
+fWUEHm+hpcSwaUDF3bfGEsFzf04iKgk=
+=8LJx
+-----END PGP SIGNATURE-----

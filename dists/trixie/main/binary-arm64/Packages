@@ -1,0 +1,19 @@
+Package: rydersec-telescope
+Version: 0.0.1~SNAPSHOT.202612092313.g516c3c8-1
+Architecture: all
+Maintainer: Aaron Spiteri <azzmosphere@gmail.com>
+Installed-Size: 66908
+Depends: docker-ce | docker.io, docker-compose-plugin | docker-compose-v2, adduser, init-system-helpers
+Priority: optional
+Section: net
+Filename: pool/main/r/rydersec-telescope/rydersec-telescope_0.0.1~SNAPSHOT.202612092313.g516c3c8-1_all.deb
+Size: 59864524
+SHA256: 3fe1fc68d477f14422036cc6bedfb195f6c48c3f040fe393943b9b9f71ec618c
+SHA1: 5f36d056933c681be20cd7072bd73030ee35a2bb
+MD5sum: e43b14033628eadddfd61b8a969d7d0a
+Description: RyderSec telescope
+ The RyderSec telescope: its jar, the compose file that runs PostgreSQL, the
+ app and a TLS front as containers, the first-boot script, the telescope
+ command and a systemd unit. Carries no credentials and no state; both are
+ made on the host by first-boot and live in /srv/telescope.
+

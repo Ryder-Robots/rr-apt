@@ -1,16 +1,16 @@
 Package: rydersec-telescope
-Version: 0.0.2-1
+Version: 0.0.3-1
 Architecture: all
 Maintainer: Aaron Spiteri <azzmosphere@gmail.com>
-Installed-Size: 67016
+Installed-Size: 67028
 Depends: docker-ce | docker.io, docker-compose-plugin | docker-compose-v2, adduser, init-system-helpers
 Priority: optional
 Section: net
-Filename: pool/main/r/rydersec-telescope/rydersec-telescope_0.0.2-1_all.deb
-Size: 59957930
-SHA256: 72e6f0c7aff2d48dddb4085f0eca761918874640476fb664d25c861d1f80836b
-SHA1: b9c36a951f4ec18703306f9aea6bb2e729e8b04c
-MD5sum: 26514fbb74cc0687f05d10a1f6ec4457
+Filename: pool/main/r/rydersec-telescope/rydersec-telescope_0.0.3-1_all.deb
+Size: 59967702
+SHA256: d14478a0158af0ce5d7be11a6683daacfa6b6bc031297a6b25f36699ddb3b7b0
+SHA1: 48f1f03875b40447296cabfa863248bd51985d2f
+MD5sum: f92b2c7b238aeaa0e6ea41a20baa4a99
 Description: RyderSec telescope
  The RyderSec telescope: its jar, the compose file that runs PostgreSQL, the
  app and a TLS front as containers, the first-boot script, the telescope

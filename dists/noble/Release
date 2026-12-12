@@ -1,28 +1,28 @@
 Origin: Ryder Robots
 Label: Ryder Robots
 Codename: noble
-Date: Thu, 10 Dec 2026 05:39:47 UTC
+Date: Sat, 12 Dec 2026 04:12:28 UTC
 Architectures: arm64 amd64
 Components: main
 Description: Ryder Robots ROS2 Debian Packages
 MD5Sum:
- 5a7e3abaa45a7246be8fef3228a42a4e 2872 main/binary-arm64/Packages
- 06bc97c6f2ce1136eb22b0cd8d99acaa 1419 main/binary-arm64/Packages.gz
+ 7daea4fa54eee558ab853fb0969cfaed 2854 main/binary-arm64/Packages
+ bf3cec4f423bdfd3c2f2a2757072bcf9 1408 main/binary-arm64/Packages.gz
  1c094b582d169467fad94fc29fa24c91 124 main/binary-arm64/Release
- e004e21350bb21cbd67cf6e1b0b15250 2505 main/binary-amd64/Packages
- 43b0ef247a75344881a2efca74c27cb7 1228 main/binary-amd64/Packages.gz
+ 7ce8b5fa9c891f544a5c03867d12161a 2487 main/binary-amd64/Packages
+ 7a1ed8e83e722ec7aabc9ebc5c778979 1217 main/binary-amd64/Packages.gz
  887597821004174fc8e953d64825ee07 124 main/binary-amd64/Release
 SHA1:
- ec94990de548e845c42c854181135ec50f12dcab 2872 main/binary-arm64/Packages
- 8990951e7b268083d7c5484046191d37b59b996e 1419 main/binary-arm64/Packages.gz
+ 94fd37f8eab46cd24b502243882844bb62a24d62 2854 main/binary-arm64/Packages
+ 0c68df1fa143856cf52e491d4f63e608a8e131ad 1408 main/binary-arm64/Packages.gz
  dfa51f9118e077746ab97b3f0af573f279c77e27 124 main/binary-arm64/Release
- 5fa1c4dd1e07b1254c8c5e241df8d6a97fcf2257 2505 main/binary-amd64/Packages
- be0fa99c9909d3b32c1d7a537df2e6304c58e182 1228 main/binary-amd64/Packages.gz
+ dbe099543ad20a413154a91a75f8a2c20077562c 2487 main/binary-amd64/Packages
+ dc2bb453910a79b0b764968f0cf1d6ca520f3876 1217 main/binary-amd64/Packages.gz
  6ae8e43eeb74e72710338e1ccaed53e4633a37d1 124 main/binary-amd64/Release
 SHA256:
- aed3885b271b950bca7b3e978f02fdce36832fff054cc831faf1d273422e763d 2872 main/binary-arm64/Packages
- c7999240302f48217ea288c5ab7eff37b2176c0a74147bf6b54a379e449f205b 1419 main/binary-arm64/Packages.gz
+ 446d6a9a381402a3472635005861600e1898db1a7f0cced74e4e3f3f27072644 2854 main/binary-arm64/Packages
+ 92e39b8a93b8508e1cf8bc8cd055303093514e29731ddcd580cefe33ffc11044 1408 main/binary-arm64/Packages.gz
  3f091951556001988b99967f4f91861e746679648195a541e0bde94d0058a2de 124 main/binary-arm64/Release
- 474323b56c33b388632004b95f28239242acd8d0feb59c65aa10b9409c6881c8 2505 main/binary-amd64/Packages
- 542992054a6cf3b4618bfa7b04c8d122a5cab14b231f695d002fc69d5512cbe7 1228 main/binary-amd64/Packages.gz
+ 84ad5ced9fc1c934de142015e56cb880235ae1057ee8bb0a7712839916a4d476 2487 main/binary-amd64/Packages
+ 5ce649542ee5dd6f52d2b898d6ebfdd0ee516dec8645e7343972a832a77d3f18 1217 main/binary-amd64/Packages.gz
  fa326f6fca8fd82568695d95894aa64729b28793209b7099269bf82e7dd02eb6 124 main/binary-amd64/Release

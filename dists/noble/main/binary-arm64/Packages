@@ -43,19 +43,19 @@ Description: Omada controller host: compose stack, unit, host values
  when the rendered config changed. Carries no credentials.
 
 Package: rydersec-satellite
-Version: 0.0.1~SNAPSHOT-2
+Version: 0.0.2-1
 Architecture: all
 Maintainer: Aaron Spiteri <azzmosphere@gmail.com>
-Installed-Size: 53372
+Installed-Size: 53404
 Depends: openjdk-17-jre-headless | java17-runtime-headless, adduser, init-system-helpers
 Recommends: trivy, docker.io | docker-ce-cli, docker-compose-v2 | docker-compose-plugin
 Priority: optional
 Section: net
-Filename: pool/main/r/rydersec-satellite/rydersec-satellite_0.0.1~SNAPSHOT-2_all.deb
-Size: 47578936
-SHA256: 0deee97372d7c36182aea8f2a4ee201551a9eaa44ca50a61394d148855d026d1
-SHA1: 8fc5fe7be334d32205c805a471f84a1ca666bc18
-MD5sum: 6269399eafa1a7ee657802bfd2e4f83f
+Filename: pool/main/r/rydersec-satellite/rydersec-satellite_0.0.2-1_all.deb
+Size: 47596838
+SHA256: a4ba7af1f6491f70c1deaa79ea7b25459c33b00295d5c862869c41050d2ba82f
+SHA1: 37a363c72d6339a90cbcd1eea66115c0e25b9894
+MD5sum: 6834a09da9404bd6caf0bcd347af2640
 Description: RyderSec satellite node service
  The satellite service for a RyderSec node, with its systemd unit and system
  user. Carries no credentials; configuration is provisioned separately.

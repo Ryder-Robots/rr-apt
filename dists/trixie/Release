@@ -1,28 +1,28 @@
 Origin: Ryder Robots
 Label: Ryder Robots
 Codename: trixie
-Date: Sun, 13 Dec 2026 10:02:45 UTC
+Date: Sun, 13 Dec 2026 17:21:21 UTC
 Architectures: arm64 amd64
 Components: main
 Description: Ryder Robots Debian 13 (trixie) Packages
 MD5Sum:
- afb1099416de69971ce2c367d3c17ad7 841 main/binary-arm64/Packages
- 4f89b4f1f1f9790d6a7958e2ec60c506 537 main/binary-arm64/Packages.gz
+ d6b91425494b99d65090c5dc9a31a066 841 main/binary-arm64/Packages
+ b17c79088a61f526825c2f92e501d550 538 main/binary-arm64/Packages.gz
  d98e33091031d7ca8d063fe08e09b767 131 main/binary-arm64/Release
- afb1099416de69971ce2c367d3c17ad7 841 main/binary-amd64/Packages
- 4f89b4f1f1f9790d6a7958e2ec60c506 537 main/binary-amd64/Packages.gz
+ d6b91425494b99d65090c5dc9a31a066 841 main/binary-amd64/Packages
+ b17c79088a61f526825c2f92e501d550 538 main/binary-amd64/Packages.gz
  c91c350609d36c12d4462b87ee1e9af3 131 main/binary-amd64/Release
 SHA1:
- a2a7c1802b1f86d1549ecca738f8ace5d4dd9ee0 841 main/binary-arm64/Packages
- 5567d79a4a7ae5e91856475022e4481c9bbce24c 537 main/binary-arm64/Packages.gz
+ 92965ffc7efb69770687b35f2a19f6044bd4c8c7 841 main/binary-arm64/Packages
+ 0c0193f51578c98735db314bc6b0ef81f0c80986 538 main/binary-arm64/Packages.gz
  c337992498bf741f4b2da0dd9f2842d729334341 131 main/binary-arm64/Release
- a2a7c1802b1f86d1549ecca738f8ace5d4dd9ee0 841 main/binary-amd64/Packages
- 5567d79a4a7ae5e91856475022e4481c9bbce24c 537 main/binary-amd64/Packages.gz
+ 92965ffc7efb69770687b35f2a19f6044bd4c8c7 841 main/binary-amd64/Packages
+ 0c0193f51578c98735db314bc6b0ef81f0c80986 538 main/binary-amd64/Packages.gz
  7029c8311f50f116a7d202220a664908dd56d7be 131 main/binary-amd64/Release
 SHA256:
- dfeae14231e9f90ff2d1f508e90e5d07d1babe7b60bdd5907eda41bd37e3ba0a 841 main/binary-arm64/Packages
- d1484cdf49a20bdb1551282a447611c3045b093a06504d9b1def8b0cc1710afa 537 main/binary-arm64/Packages.gz
+ 5a056d6eb6cf0f5c8d59bde1f391db0be2111feafa3b5b8f6634351fbb7b42e1 841 main/binary-arm64/Packages
+ db46836a9bde88b4b0ce2b797e59c8c3ffdd001c50d0ac0788c79a587971ffdd 538 main/binary-arm64/Packages.gz
  c2b00393a30e0e5456883d7f0f9f5be8d10928c92c8334306338c826e98e2c18 131 main/binary-arm64/Release
- dfeae14231e9f90ff2d1f508e90e5d07d1babe7b60bdd5907eda41bd37e3ba0a 841 main/binary-amd64/Packages
- d1484cdf49a20bdb1551282a447611c3045b093a06504d9b1def8b0cc1710afa 537 main/binary-amd64/Packages.gz
+ 5a056d6eb6cf0f5c8d59bde1f391db0be2111feafa3b5b8f6634351fbb7b42e1 841 main/binary-amd64/Packages
+ db46836a9bde88b4b0ce2b797e59c8c3ffdd001c50d0ac0788c79a587971ffdd 538 main/binary-amd64/Packages.gz
  5f8ecb88e2eff12a8a43d5a3ea9c40335528aeb96cb936e9fa93b8ae880f3898 131 main/binary-amd64/Release
